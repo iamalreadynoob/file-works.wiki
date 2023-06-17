@@ -1,0 +1,58 @@
+# What is file-works?
+
+* **file-works** is the library which is developed to maintain file communication easily than traditional processes and ways.
+* Also it supports **encoding & decoding**, **shortcut methods** and **parsing** concepts in basic level.
+* It is a **Java** library which is 100% open source.
+* The library has jvm 11 support.
+
+***
+
+# Supported File Extensions
+
+* Any plain text files (**txt** for example)
+* Data files (**csv**, **tsv** etc.)
+* Save Files
+* Cluster Files
+* Text Info Files
+* Visual Text Documents
+* Flare Files
+
+***
+
+# Libraries
+
+## 'decoding' Package
+
+* SigmaDecoding
+
+## 'encoding' Package
+
+* SigmaEncoding
+
+## 'fileReading' Package
+
+* DataReading
+* SavfReading
+* ScluReading
+* TextReading
+* TinfReading
+* VitdReading
+
+## 'fileWriting' Package
+
+* DataWriting
+* SavfWriting
+* ScluWriting
+* TextWriting
+* TinfWriting
+
+## 'flareManipulation' Package
+
+* Dimension
+* Flare
+
+## 'stringHandling' Package
+
+* Parsing
+* PhraseManipulation
+* ShortedProcesses
