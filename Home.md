@@ -19,7 +19,7 @@
 
 ***
 
-# Libraries
+# Classes
 
 ## 'decoding' Package
 
