@@ -10,6 +10,7 @@
 * It returns how many dimensions it has.
 
 **Parameter(s)**: void
+
 **Returns**: int
 
 ***
@@ -17,6 +18,7 @@
 # getLayerSizes
 
 **Parameter(s)**: void
+
 **Returns**: ArrayList\<Integer\>
 
 ***
@@ -26,6 +28,7 @@
 * It adds a layer to the last.
 
 **Parameter(s)**: Integer _size_
+
 **Returns**: void
 
 ***
@@ -33,6 +36,7 @@
 # addLayer
 
 **Parameter(s)**: int _index_, Integer _size_ 
+
 **Returns**: void
 
 ***
@@ -40,6 +44,7 @@
 # removeLayer
 
 **Parameter(s)**: int _index_
+
 **Returns**: void
 
 ***
@@ -47,4 +52,5 @@
 # setLayerSize
 
 **Parameter(s)**: int _layer_, Integer _size_
+
 **Returns**: void
