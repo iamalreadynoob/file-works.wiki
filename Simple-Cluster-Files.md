@@ -1,4 +1,4 @@
-## Explaination
+## Explanation
 
 * Simple cluster files store two clusters inside file with their **relationships**.
 * These relationships are **combination**, **intersection**, **difference** and **xor**.
