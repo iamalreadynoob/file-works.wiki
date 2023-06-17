@@ -13,7 +13,7 @@
 * Data files (**csv**, **tsv** etc.)
 * [Save Files](https://github.com/iamalreadynoob/file-works/wiki/Save-Files)
 * [Simple Cluster Files](https://github.com/iamalreadynoob/file-works/wiki/Simple-Cluster-Files)
-* Text Info Files
+* [Text Info Files](https://github.com/iamalreadynoob/file-works/wiki/Text-Info-Files)
 * Visual Text Documents
 * Flare Files
 
