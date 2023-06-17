@@ -35,7 +35,7 @@
 * [SavfReading](https://github.com/iamalreadynoob/file-works/wiki/SavfReading)
 * [ScluReading](https://github.com/iamalreadynoob/file-works/wiki/ScluReading)
 * [TextReading](https://github.com/iamalreadynoob/file-works/wiki/TextReading)
-* TinfReading
+* [TinfReading](https://github.com/iamalreadynoob/file-works/wiki/TinfReading)
 * VitdReading
 
 ## 'fileWriting' Package
