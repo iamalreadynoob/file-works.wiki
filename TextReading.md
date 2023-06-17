@@ -6,7 +6,7 @@
 
 **Parameter(s)**: String _path_
 
-**Returns**: ArrayList<String> _lines_
+**Returns**: ArrayList\<String\> _lines_
 
 ***
 
@@ -14,7 +14,7 @@
 
 **Parameter(s)**: int _from_, int _to_, String _path_
 
-**Returns**: ArrayList<String> _requestedLines_
+**Returns**: ArrayList\<String\> _requestedLines_
 
 * from and to values are **inclusive**.
 
