@@ -27,14 +27,14 @@
 
 ## 'encoding' Package
 
-* SigmaEncoding
+* [SigmaEncoding](https://github.com/iamalreadynoob/file-works/wiki/SigmaEncoding)
 
 ## 'fileReading' Package
 
-* DataReading
-* SavfReading
-* ScluReading
-* TextReading
+* [DataReading](https://github.com/iamalreadynoob/file-works/wiki/DataReading)
+* [SavfReading](https://github.com/iamalreadynoob/file-works/wiki/SavfReading)
+* [ScluReading](https://github.com/iamalreadynoob/file-works/wiki/ScluReading)
+* [TextReading](https://github.com/iamalreadynoob/file-works/wiki/TextReading)
 * TinfReading
 * VitdReading
 
