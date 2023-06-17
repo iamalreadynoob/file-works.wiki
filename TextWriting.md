@@ -31,6 +31,7 @@
 # change
 
 **Parameter(s)**: String _path_, String _newLine_, int _line_
+
 **Returns**: void
 
 * It changes the requested line.
