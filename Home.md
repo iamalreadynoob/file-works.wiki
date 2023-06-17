@@ -36,15 +36,15 @@
 * [ScluReading](https://github.com/iamalreadynoob/file-works/wiki/ScluReading)
 * [TextReading](https://github.com/iamalreadynoob/file-works/wiki/TextReading)
 * [TinfReading](https://github.com/iamalreadynoob/file-works/wiki/TinfReading)
-* VitdReading
+* [VitdReading](https://github.com/iamalreadynoob/file-works/wiki/VitdReading)
 
 ## 'fileWriting' Package
 
-* DataWriting
-* SavfWriting
-* ScluWriting
-* TextWriting
-* TinfWriting
+* [DataWriting](https://github.com/iamalreadynoob/file-works/wiki/DataWriting)
+* [SavfWriting](https://github.com/iamalreadynoob/file-works/wiki/SavfWriting)
+* [ScluWriting](https://github.com/iamalreadynoob/file-works/wiki/ScluWriting)
+* [TextWriting](https://github.com/iamalreadynoob/file-works/wiki/TextWriting)
+* [TinfWriting](https://github.com/iamalreadynoob/file-works/wiki/TinfWriting)
 
 ## 'flareManipulation' Package
 
