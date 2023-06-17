@@ -10,7 +10,7 @@
 
 **Parameter(s)**: void
 
-**Returns**: ArrayList<String> _setA_
+**Returns**: ArrayList\<String\> _setA_
 
 ***
 
@@ -18,7 +18,7 @@
 
 **Parameter(s)**: void
 
-**Returns**: ArrayList<String> _setB_
+**Returns**: ArrayList\<String\> _setB_
 
 ***
 
@@ -42,7 +42,7 @@
 
 **Parameter(s)**: void
 
-**Returns**: ArrayList<String> _common_
+**Returns**: ArrayList\<String\> _common_
 
 ***
 
@@ -50,7 +50,7 @@
 
 **Parameter(s)**: void
 
-**Returns**: ArrayList<String> _total_
+**Returns**: ArrayList\<String\> _total_
 
 ***
 
@@ -58,7 +58,7 @@
 
 **Parameter(s)**: void
 
-**Returns**: ArrayList<String> _onlyA_
+**Returns**: ArrayList\<String\> _onlyA_
 
 ***
 
@@ -66,7 +66,7 @@
 
 **Parameter(s)**: void
 
-**Returns**: ArrayList<String> _onlyB_
+**Returns**: ArrayList\<String\> _onlyB_
 
 ***
 
@@ -74,4 +74,4 @@
 
 **Parameter(s)**: void
 
-**Returns**: ArrayList<String> _unique_
+**Returns**: ArrayList\<String\> _unique_
