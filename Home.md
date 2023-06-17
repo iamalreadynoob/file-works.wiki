@@ -15,7 +15,7 @@
 * [Simple Cluster Files](https://github.com/iamalreadynoob/file-works/wiki/Simple-Cluster-Files)
 * [Text Info Files](https://github.com/iamalreadynoob/file-works/wiki/Text-Info-Files)
 * [Visual Text Documents](https://github.com/iamalreadynoob/file-works/wiki/Visual-Text-Documents)
-* [Flare Files](https://github.com/iamalreadynoob/file-works/wiki/Visual-Text-Documents)
+* [Flare Files](https://github.com/iamalreadynoob/file-works/wiki/Flare-Files)
 
 ***
 
