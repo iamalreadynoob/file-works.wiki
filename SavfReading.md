@@ -10,7 +10,7 @@
 
 **Parameter(s)**: void
 
-**Returns**: ArrayList<String> _values_
+**Returns**: ArrayList\<String\> _values_
 
 ***
 
@@ -18,7 +18,7 @@
 
 **Parameter(s)**: void
 
-**Returns**: ArrayList<String> _parameters_
+**Returns**: ArrayList\<String\> _parameters_
 
 ***
 
