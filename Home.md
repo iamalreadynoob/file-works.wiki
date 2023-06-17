@@ -23,7 +23,7 @@
 
 ## 'decoding' Package
 
-* SigmaDecoding
+* [SigmaDecoding](https://github.com/iamalreadynoob/file-works/wiki/SigmaDecoding)
 
 ## 'encoding' Package
 
