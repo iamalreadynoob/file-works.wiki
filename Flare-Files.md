@@ -3,6 +3,8 @@
 * Flare files were designed as multi dimensional, which is called as **layer**, charts which stores data with its location.
 * These files have **flr** extension.
 * The pattern for each line is in `[location]data` form.
+* Each data piece is called **brick**.
+* Each data - location relation is called **bridge**.
 
 ***
 
