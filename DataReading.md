@@ -41,7 +41,7 @@ Returns: void
 
 Parameter(s): void
 
-Returns: ArrayList<String> _headers_
+Returns: ArrayList\<String\> _headers_
 
 ***
 
@@ -49,4 +49,4 @@ Returns: ArrayList<String> _headers_
 
 Parameter(s): String _header_
 
-Returns: ArrayList<String> _column_
+Returns: ArrayList\<String\> _column_
