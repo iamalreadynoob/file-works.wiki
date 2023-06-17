@@ -45,7 +45,7 @@
 
 ***
 
-#getRawTexts
+# getRawTexts
 
 **Parameter(s)**: void
 **Returns**: ArrayList\<ArrayList\<String\>\>
