@@ -48,11 +48,11 @@
 
 ## 'flareManipulation' Package
 
-* Dimension
-* Flare
+* [Dimension](https://github.com/iamalreadynoob/file-works/wiki/Dimension)
+* [Flare](https://github.com/iamalreadynoob/file-works/wiki/Flare)
 
 ## 'stringHandling' Package
 
-* Parsing
-* PhraseManipulation
-* ShortedProcesses
+* [Parsing](https://github.com/iamalreadynoob/file-works/wiki/Parsing)
+* [PhraseManipulation](https://github.com/iamalreadynoob/file-works/wiki/PhraseManipulation)
+* [ShortedProcesses](https://github.com/iamalreadynoob/file-works/wiki/ShortedProcesses)
