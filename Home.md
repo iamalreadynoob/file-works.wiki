@@ -41,6 +41,7 @@
 ## 'fileWriting' Package
 
 * [DataWriting](https://github.com/iamalreadynoob/file-works/wiki/DataWriting)
+* [MarkdownWriting](https://github.com/iamalreadynoob/file-works/wiki/MarkdownWriting)
 * [SavfWriting](https://github.com/iamalreadynoob/file-works/wiki/SavfWriting)
 * [ScluWriting](https://github.com/iamalreadynoob/file-works/wiki/ScluWriting)
 * [TextWriting](https://github.com/iamalreadynoob/file-works/wiki/TextWriting)
