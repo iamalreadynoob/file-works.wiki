@@ -11,6 +11,7 @@
 
 * Any plain text files (**txt** for example)
 * Data files (**csv**, **tsv** etc.)
+* Markdown
 * [Save Files](https://github.com/iamalreadynoob/file-works/wiki/Save-Files)
 * [Simple Cluster Files](https://github.com/iamalreadynoob/file-works/wiki/Simple-Cluster-Files)
 * [Text Info Files](https://github.com/iamalreadynoob/file-works/wiki/Text-Info-Files)
