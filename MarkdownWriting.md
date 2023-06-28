@@ -87,6 +87,29 @@
 
 **Returns**: void
 
+### Tasklists
+
+* If a tasklist component is desired to implement inside the text, there must be given two ArrayList\<String\> parameters. During first one holding task inputs, the second one holds complementing information about them.
+
+* In the second ArrayList, the required data may be stored with vary representations:
+
+| Task is done | Task is not done |
+| --- | --- |
+| 1 | 0 |
+| true | false |
+| t | f |
+| yes | no |
+| y | n |
+| done | not |
+| x | o |
+
+* At the background, library is not sensitive to capital letters, which is why there is no importance the writing form of data.
+
+### Tables
+
+* If **TABLE** is selected type then each ArrayList\<String\> which holds a column must start with its header (index 0).
+* If **TABLE\_WITH\_HEADERS\_FIRST** is selected type then first ArrayList\<String\> must hold all headers.
+
 ## addLinkage
 
 **Parameter(s)**: Linkage linkage, String prompt, String link
